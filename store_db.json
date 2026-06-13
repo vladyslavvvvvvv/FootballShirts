@@ -7,21 +7,21 @@
   },
   {
     "id": 2,
-    "title": "Liverpool Away Jersey",
+    "title": "Portugal National Team Away Kit",
     "price": 79.99,
-    "image": "liverpool_away.jpg"
+    "image": "portugal_away.jpg"
   },
   {
     "id": 3,
-    "title": "Arsenal Classic 2023",
+    "title": "Arsenal Home Kit 2023",
     "price": 84.99,
-    "image": "arsenal_classic.jpg"
+    "image": "arsenal_home.jpg"
   },
   {
     "id": 4,
-    "title": "Chelsea Third Jersey",
+    "title": "South Africa National Team Home Jersey",
     "price": 74.99,
-    "image": "chelsea_third.jpg"
+    "image": "south_africa_home.jpg"
   },
   {
     "id": 5,
@@ -31,19 +31,19 @@
   },
   {
     "id": 6,
-    "title": "Barcelona Away Jersey",
+    "title": "Panama Third Jersey",
     "price": 82.99,
-    "image": "barcelona_away.jpg"
+    "image": "panama_third.jpg"
   },
   {
     "id": 7,
-    "title": "Bayern Munich Jersey",
+    "title": "Bayern Munich Home Jersey",
     "price": 87.99,
-    "image": "bayern_jersey.jpg"
+    "image": "bayern_home.jpg"
   },
   {
     "id": 8,
-    "title": "Paris Saint-Germain Home",
+    "title": "Paris Saint-Germain Home Jersey",
     "price": 91.99,
     "image": "psg_home.jpg"
   }

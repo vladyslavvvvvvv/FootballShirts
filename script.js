@@ -24,14 +24,42 @@ async function loadProducts() {
 function displayProducts() {
   let container = document.getElementById('products');
   container.innerHTML = '';
-  
+
   for (let p of products) {
     let card = document.createElement('div');
     card.className = 'product-card';
-    card.innerHTML = '<div class="product-image"><img src="images/' + p.image + '"></div>';
-    card.innerHTML += '<h2 class="product-title">' + p.title + '</h2>';
-    card.innerHTML += '<p class="product-price">$' + p.price + '</p>';
-    card.innerHTML += '<button onclick="addToCart(' + p.id + ')">Add to Cart</button>';
+
+    let imageBox = document.createElement('div');
+    imageBox.className = 'product-image';
+
+    let image = document.createElement('img');
+    image.src = 'images/' + p.image;
+    image.alt = p.title;
+
+    let info = document.createElement('div');
+    info.className = 'product-info';
+
+    let button = document.createElement('button');
+    button.className = 'btn-add-cart';
+    button.textContent = 'Add to Cart';
+    button.onclick = function () {
+      addToCart(p.id);
+    };
+
+    let title = document.createElement('h2');
+    title.className = 'product-title';
+    title.textContent = p.title;
+
+    let price = document.createElement('p');
+    price.className = 'product-price';
+    price.textContent = '$' + p.price;
+
+    imageBox.appendChild(image);
+    info.appendChild(button);
+    info.appendChild(title);
+    info.appendChild(price);
+    card.appendChild(imageBox);
+    card.appendChild(info);
     container.appendChild(card);
   }
 }
