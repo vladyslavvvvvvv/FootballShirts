@@ -7,13 +7,13 @@
   },
   {
     "id": 2,
-    "title": "Portugal National Team Away Kit",
+    "title": "Portugal National Team Away Jersey",
     "price": 79.99,
     "image": "portugal_away.jpg"
   },
   {
     "id": 3,
-    "title": "Arsenal Home Kit 2023",
+    "title": "Arsenal Home Jersey 2023",
     "price": 84.99,
     "image": "arsenal_home.jpg"
   },
@@ -25,7 +25,7 @@
   },
   {
     "id": 5,
-    "title": "Real Madrid Home Kit",
+    "title": "Real Madrid Home Jersey",
     "price": 94.99,
     "image": "real_madrid_home.jpg"
   },
