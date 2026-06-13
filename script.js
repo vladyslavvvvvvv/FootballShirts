@@ -16,7 +16,7 @@ function loadCart() {
 }
 
 async function loadProducts() {
-  let response = await fetch('../store_db.json');
+  let response = await fetch('store_db.json');
   products = await response.json();
   displayProducts();
 }

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Manchester United Home Jersey",
+    "price": 89.99,
+    "image": "mutd_home.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Liverpool Away Jersey",
+    "price": 79.99,
+    "image": "liverpool_away.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Arsenal Classic 2023",
+    "price": 84.99,
+    "image": "arsenal_classic.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Chelsea Third Jersey",
+    "price": 74.99,
+    "image": "chelsea_third.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Real Madrid Home Kit",
+    "price": 94.99,
+    "image": "real_madrid_home.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Barcelona Away Jersey",
+    "price": 82.99,
+    "image": "barcelona_away.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Bayern Munich Jersey",
+    "price": 87.99,
+    "image": "bayern_jersey.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Paris Saint-Germain Home",
+    "price": 91.99,
+    "image": "psg_home.jpg"
+  }
+]
