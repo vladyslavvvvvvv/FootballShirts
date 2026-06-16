@@ -71,19 +71,17 @@ function addToCart(id) {
   if (item) {
     item.quantity++;
   } else {
-    cart.push({
-      id: product.id,
-      title: product.title,
-      price: product.price,
-      image: product.image,
-      quantity: 1
-    });
+    cart.push({id: product.id, title: product.title, price: product.price, image: product.image, quantity: 1});
   }
   
   saveCart();
+  let total = cart.reduce((s, i) => s + i.quantity, 0);
+  document.getElementById('count').textContent = total;
 }
 
 document.addEventListener('DOMContentLoaded', () => {
   loadCart();
   loadProducts();
+  let total = cart.reduce((s, i) => s + i.quantity, 0);
+  document.getElementById('count').textContent = total;
 });

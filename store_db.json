@@ -3,7 +3,7 @@
     "id": 1,
     "title": "Manchester United Home Jersey",
     "price": 89.99,
-    "image": "mutd_home.jpg"
+    "image": "man_utd_home.jpg"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "id": 6,
     "title": "Panama Third Jersey",
     "price": 82.99,
-    "image": "panama_third.jpg"
+    "image": "panama_third.png"
   },
   {
     "id": 7,
