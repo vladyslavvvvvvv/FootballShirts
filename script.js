@@ -3,14 +3,23 @@ let products = [];
 let cart = [];
 
 function saveCart() {
-  document.cookie = 'cart=' + JSON.stringify(cart);
+  document.cookie =
+    'cart=' + encodeURIComponent(JSON.stringify(cart)) + ';path=/';
 }
-
 function loadCart() {
   let cookies = document.cookie.split(';');
+
   for (let c of cookies) {
-    if (c.includes('cart=')) {
-      cart = JSON.parse(c.split('=')[1]);
+    c = c.trim();
+
+    if (c.startsWith('cart=')) {
+      try {
+        cart = JSON.parse(
+          decodeURIComponent(c.substring(5))
+        );
+      } catch {
+        cart = [];
+      }
     }
   }
 }
