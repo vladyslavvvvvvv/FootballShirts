@@ -6,6 +6,7 @@ function saveCart() {
   document.cookie =
     'cart=' + encodeURIComponent(JSON.stringify(cart)) + ';path=/';
 }
+
 function loadCart() {
   let cookies = document.cookie.split(';');
 
@@ -23,18 +24,40 @@ function loadCart() {
     }
   }
 }
+function searchProducts() {
+  const term = document
+    .getElementById('search')
+    .value
+    .toLowerCase();
 
+  const filtered = products.filter(product =>
+    product.title.toLowerCase().includes(term)
+  );
+
+  displayProducts(filtered);
+}
 async function loadProducts() {
   let response = await fetch('store_db.json');
   products = await response.json();
   displayProducts();
 }
+function sortProducts(order) {
+  let sorted = [...products];
 
-function displayProducts() {
+  if (order === "low") {
+    sorted.sort((a, b) => a.price - b.price);
+  } else if (order === "high") {
+    sorted.sort((a, b) => b.price - a.price);
+  }
+
+  displayProducts(sorted);
+}
+
+function displayProducts(productList = products) {
   let container = document.getElementById('products');
   container.innerHTML = '';
 
-  for (let p of products) {
+  for (let p of productList) {
     let card = document.createElement('div');
     card.className = 'product-card';
 
@@ -67,8 +90,10 @@ function displayProducts() {
     info.appendChild(button);
     info.appendChild(title);
     info.appendChild(price);
+
     card.appendChild(imageBox);
     card.appendChild(info);
+
     container.appendChild(card);
   }
 }
@@ -86,6 +111,9 @@ function addToCart(id) {
   saveCart();
   let total = cart.reduce((s, i) => s + i.quantity, 0);
   document.getElementById('count').textContent = total;
+  saveCart();
+
+
 }
 
 document.addEventListener('DOMContentLoaded', () => {

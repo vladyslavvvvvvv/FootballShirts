@@ -47,7 +47,13 @@ function deleteItem(id) {
     show();
   }
 }
-
+function clearCart() {
+  if (confirm("Clear your entire cart?")) {
+    cart = [];
+    saveCart();
+    show();
+  }
+}
 function show() {
   let html = '';
 
@@ -103,6 +109,7 @@ function show() {
             >
               Delete
             </button>
+
 
           </div>
 
