@@ -48,10 +48,11 @@ function deleteItem(id) {
   }
 }
 function clearCart() {
-  if (confirm("Clear your entire cart?")) {
+  if (confirm("Clear your cart?")) {
     cart = [];
     saveCart();
     show();
+    updateCartUI();
   }
 }
 function show() {

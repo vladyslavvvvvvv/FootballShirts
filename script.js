@@ -24,6 +24,36 @@ function loadCart() {
     }
   }
 }
+function updateCartUI() {
+  let totalItems = cart.reduce((s, i) => s + i.quantity, 0);
+  let totalPrice = cart.reduce((s, i) => s + i.price * i.quantity, 0);
+
+  document.getElementById('count').textContent = totalItems;
+
+  let totalEl = document.getElementById('cart-total');
+  if (totalEl) {
+    totalEl.textContent = "$" + totalPrice.toFixed(2);
+  }
+}
+function filterCategory(type) {
+  if (type === "all") {
+    displayProducts(products);
+    return;
+  }
+
+  let filtered = products.filter(p => p.category === type);
+
+  displayProducts(filtered);
+}
+if (cart.length === 0) {
+  html = `
+    <div style="text-align:center;padding:40px">
+      <h3>Your cart is empty 🛒</h3>
+      <p>Add some football shirts!</p>
+      <a href="index.html">Go shopping</a>
+    </div>
+  `;
+}
 function searchProducts() {
   const term = document
     .getElementById('search')
@@ -115,7 +145,16 @@ function addToCart(id) {
 
 
 }
+function showToast(msg) {
+  let toast = document.getElementById("toast");
+  toast.textContent = msg;
+  toast.style.display = "block";
 
+  setTimeout(() => {
+    toast.style.display = "none";
+  }, 1500);
+}
+showToast("Added to cart!");
 document.addEventListener('DOMContentLoaded', () => {
   loadCart();
   loadProducts();

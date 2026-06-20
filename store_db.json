@@ -3,48 +3,168 @@
     "id": 1,
     "title": "Manchester United Home Jersey",
     "price": 89.99,
-    "image": "man_utd_home.jpg"
+    "image": "man_utd_home.jpg",
+    "category": "club"
   },
   {
     "id": 2,
     "title": "Portugal National Team Away Jersey",
     "price": 79.99,
-    "image": "portugal_away.jpg"
+    "image": "portugal_away.jpg",
+    "category": "national"
   },
   {
     "id": 3,
     "title": "Arsenal Home Jersey 2023",
     "price": 84.99,
-    "image": "arsenal_home.jpg"
+    "image": "arsenal_home.jpg",
+    "category": "club"
   },
   {
     "id": 4,
     "title": "South Africa National Team Home Jersey",
     "price": 74.99,
-    "image": "south_africa_home.jpg"
+    "image": "south_africa_home.jpg",
+    "category": "national"
   },
   {
     "id": 5,
     "title": "Real Madrid Home Jersey",
     "price": 94.99,
-    "image": "real_madrid_home.jpg"
+    "image": "real_madrid_home.jpg",
+    "category": "club"
   },
   {
     "id": 6,
     "title": "Panama Third Jersey",
     "price": 82.99,
-    "image": "panama_third.png"
+    "image": "panama_third.png",
+    "category": "national"
   },
   {
     "id": 7,
     "title": "Bayern Munich Home Jersey",
     "price": 87.99,
-    "image": "bayern_home.jpg"
+    "image": "bayern_home.jpg",
+    "category": "club"
   },
   {
     "id": 8,
     "title": "Paris Saint-Germain Home Jersey",
     "price": 91.99,
-    "image": "psg_home.jpg"
+    "image": "psg_home.jpg",
+    "category": "club"
+  },
+  {
+    "id": 9,
+    "title": "Sweden National Team Home Jersey",
+    "price": 78.99,
+    "image": "sweden_home.jpg",
+    "category": "national"
+  },
+  {
+    "id": 10,
+    "title": "Ac milan Goalkeeper Jersey",
+    "price": 64.99, 
+    "image": "acm_gk.jpg",
+    "category": "club"
+  },
+  {
+    "id": 11,
+    "title": "Ukraine National Team Home Jersey",
+    "price": 85.99,
+    "image": "ukraine_home.jpg",
+    "category": "national"
+  },
+  {
+    "id": 12,
+    "title": "Venezuelan National Team Away Jersey",
+    "price": 89.99,
+    "image": "venezuela_away.jpg",
+    "category": "national"
+  },
+  {
+    "id": 13,
+    "title": "Ukraine National Team Away Jersey",
+    "price": 92.99,
+    "image": "ukraine_away.jpg",
+    "category": "national"
+  },
+  {
+    "id": 14,
+    "title": "Belgium National Team Away Jersey",
+    "price": 77.99,
+    "image": "belgium_away.jpg",
+    "category": "national"
+  },
+  {
+    "id": 15,
+    "title": "Brasil Away Jersey",
+    "price": 86.99,
+    "image": "brasil_away.jpg",
+    "category": "national"
+  },
+  {
+    "id": 16,
+    "title": "Hungary Home Jersey",
+    "price": 80.99,
+    "image": "hungary_home.jpg",
+    "category": "national"
+  },
+    {
+    "id": 17,
+    "title": "Peru Away Jersey",
+    "price": 99.99,
+    "image": "peru_away.jpg",
+    "category": "national"
+  },  {
+    "id": 18,
+    "title": "Australia Away Jersey",
+    "price": 100.99,
+    "image": "australia_away.jpg",
+    "category": "national"
+  },  {
+    "id": 19,
+    "title": "New Zealand Home Jersey",
+    "price": 119.99,
+    "image": "new_zealand_home.jpg",
+    "category": "national"
+  },  {
+    "id": 20,
+    "title": "Morocco Goalkeeper Jersey",
+    "price": 50.99,
+    "image": "morocco_gk.jpg",
+    "category": "national"
+  },  {
+    "id": 21,
+    "title": "France Home Jersey",
+    "price": 109.99,
+    "image": "france_home.jpg",
+    "category": "national"
+  },  {
+    "id": 22,
+    "title": "Saudi Arabia Away Jersey",
+    "price": 87.99,
+    "image": "saudi_arabia_away.jpg",
+    "category": "national"
+  },  {
+    "id": 23,
+    "title": "Spain Home Jersey",
+    "price": 89.99,
+    "image": "spain_home.jpg",
+    "category": "national"
+  },  {
+    "id": 24,
+    "title": "Argentina Away Jersey",
+    "price": 58.99,
+    "image": "argentina_away.jpg",
+    "category": "national"
+  },
+   {
+    "id": 25,
+    "title": "Greece Away Jersey",
+    "price": 68.99,
+    "image": "greece_away.jpg",
+    "category": "national"
   }
 ]
